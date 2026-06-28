@@ -1,0 +1,535 @@
+2026-06-02 21:53:44,729 [INFO] =======================================================
+2026-06-02 21:53:44,730 [INFO]   ROB� BYBIT INICIADO
+2026-06-02 21:53:44,730 [INFO]   Par: BTCUSDT | Timeframe: 60m
+2026-06-02 21:53:44,730 [INFO]   EMA 12/26 | RSI 14
+2026-06-02 21:53:44,731 [INFO]   SL: 1.5%  TP: 3.0%
+2026-06-02 21:53:44,889 [INFO] =======================================================
+2026-06-02 21:53:44,889 [INFO] [21:53:44] Verificando BTCUSDT...
+2026-06-02 21:53:45,780 [INFO]   EMA12=85267.0845  EMA26=77544.2326  RSI=75.6
+2026-06-02 21:53:46,565 [INFO]   Aguardando 60s...
+
+2026-06-02 21:54:46,566 [INFO] [21:54:46] Verificando BTCUSDT...
+2026-06-02 21:54:46,916 [INFO]   EMA12=85236.3153  EMA26=77529.4178  RSI=75.2
+2026-06-02 21:54:47,659 [INFO]   Aguardando 60s...
+
+2026-06-02 21:55:47,660 [INFO] [21:55:47] Verificando BTCUSDT...
+2026-06-02 21:55:48,016 [INFO]   EMA12=85236.3153  EMA26=77529.4178  RSI=75.2
+2026-06-02 21:55:48,716 [INFO]   Aguardando 60s...
+
+2026-06-02 21:56:48,716 [INFO] [21:56:48] Verificando BTCUSDT...
+2026-06-02 21:56:49,713 [INFO]   EMA12=85020.9306  EMA26=77425.7141  RSI=72.8
+2026-06-02 21:56:50,472 [INFO]   Aguardando 60s...
+
+2026-06-02 21:57:50,473 [INFO] [21:57:50] Verificando BTCUSDT...
+2026-06-02 21:57:51,127 [INFO]   EMA12=84909.7922  EMA26=77372.2030  RSI=71.7
+2026-06-02 21:57:51,893 [INFO]   Aguardando 60s...
+
+2026-06-02 21:58:51,893 [INFO] [21:58:51] Verificando BTCUSDT...
+2026-06-02 21:58:52,914 [INFO]   EMA12=85082.4691  EMA26=77455.3437  RSI=73.5
+2026-06-02 21:58:53,613 [INFO]   Aguardando 60s...
+
+2026-06-02 21:59:53,613 [INFO] [21:59:53] Verificando BTCUSDT...
+2026-06-02 21:59:54,140 [INFO]   EMA12=85082.4691  EMA26=77455.3437  RSI=73.5
+2026-06-02 21:59:55,329 [INFO]   Aguardando 60s...
+
+2026-06-02 22:00:55,397 [INFO] [22:00:55] Verificando BTCUSDT...
+2026-06-02 22:00:55,919 [INFO]   EMA12=85625.6095  EMA26=78288.4700  RSI=71.9
+2026-06-02 22:00:56,682 [INFO]   Aguardando 60s...
+
+2026-06-02 22:01:56,683 [INFO] [22:01:56] Verificando BTCUSDT...
+2026-06-02 22:01:57,051 [INFO]   EMA12=85548.6864  EMA26=78251.4330  RSI=71.1
+2026-06-02 22:01:57,772 [INFO]   Aguardando 60s...
+
+2026-06-02 22:02:57,772 [INFO] [22:02:57] Verificando BTCUSDT...
+2026-06-02 22:02:58,130 [INFO]   EMA12=85625.6095  EMA26=78288.4700  RSI=71.9
+2026-06-02 22:02:58,866 [INFO]   Aguardando 60s...
+
+2026-06-02 22:03:58,866 [INFO] [22:03:58] Verificando BTCUSDT...
+2026-06-02 22:03:59,226 [INFO]   EMA12=85733.3018  EMA26=78340.3219  RSI=73.1
+2026-06-02 22:04:00,216 [INFO]   Aguardando 60s...
+
+2026-06-02 22:05:00,216 [INFO] [22:05:00] Verificando BTCUSDT...
+2026-06-02 22:08:41,929 [INFO] =======================================================
+2026-06-02 22:08:41,930 [INFO]   ROBO BYBIT INICIADO
+2026-06-02 22:08:41,930 [INFO]   Par: BTCUSDT | Timeframe: 60m
+2026-06-02 22:08:41,930 [INFO]   EMA 12/26 | RSI 14
+2026-06-02 22:08:41,931 [INFO]   SL: 1.5%  TP: 3.0%
+2026-06-02 22:08:41,931 [INFO]   Modo: TESTNET
+2026-06-02 22:08:41,931 [INFO] =======================================================
+2026-06-02 22:08:41,931 [INFO] [22:08:41] Verificando BTCUSDT...
+2026-06-02 22:08:42,654 [INFO]   EMA12=85794.8403  EMA26=78369.9515  RSI=73.7
+2026-06-02 22:08:43,376 [INFO]   Preco atual: 89600.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:08:43,376 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:08:43,376 [INFO]   Aguardando 60s...
+
+2026-06-02 22:09:43,377 [INFO] [22:09:43] Verificando BTCUSDT...
+2026-06-02 22:09:43,738 [INFO]   EMA12=85917.9172  EMA26=78429.2108  RSI=74.8
+2026-06-02 22:09:44,465 [INFO]   Preco atual: 90400.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:09:44,466 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:09:44,466 [INFO]   Aguardando 60s...
+
+2026-06-02 22:10:44,466 [INFO] [22:10:44] Verificando BTCUSDT...
+2026-06-02 22:10:44,879 [INFO]   EMA12=85686.7633  EMA26=78317.9145  RSI=72.6
+2026-06-02 22:10:45,778 [INFO]   Preco atual: 88897.5000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:10:45,778 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:10:45,779 [INFO]   Aguardando 60s...
+
+2026-06-02 22:11:45,779 [INFO] [22:11:45] Verificando BTCUSDT...
+2026-06-02 22:11:46,139 [INFO]   EMA12=85671.7633  EMA26=78310.6923  RSI=72.4
+2026-06-02 22:11:46,835 [INFO]   Preco atual: 88800.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:11:46,835 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:11:46,835 [INFO]   Aguardando 60s...
+
+2026-06-02 22:12:46,836 [INFO] [22:12:46] Verificando BTCUSDT...
+2026-06-02 22:12:47,199 [INFO]   EMA12=85766.9479  EMA26=78356.5219  RSI=73.4
+2026-06-02 22:12:48,582 [INFO]   Preco atual: 89418.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:12:48,582 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:12:48,583 [INFO]   Aguardando 60s...
+
+2026-06-02 22:13:48,583 [INFO] [22:13:48] Verificando BTCUSDT...
+2026-06-02 22:13:48,939 [INFO]   EMA12=85735.7633  EMA26=78341.5071  RSI=73.1
+2026-06-02 22:13:49,639 [INFO]   Preco atual: 89216.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:13:49,640 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:13:49,640 [INFO]   Aguardando 60s...
+
+2026-06-02 22:14:49,641 [INFO] [22:14:49] Verificando BTCUSDT...
+2026-06-02 22:14:50,000 [INFO]   EMA12=85856.3787  EMA26=78399.5812  RSI=74.4
+2026-06-02 22:14:50,703 [INFO]   Preco atual: 90000.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:14:50,703 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:14:50,703 [INFO]   Aguardando 60s...
+
+2026-06-02 22:15:50,704 [INFO] [22:15:50] Verificando BTCUSDT...
+2026-06-02 22:15:51,054 [INFO]   EMA12=85856.3787  EMA26=78399.5812  RSI=74.4
+2026-06-02 22:15:51,779 [INFO]   Preco atual: 90000.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:15:51,780 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:15:51,780 [INFO]   Aguardando 60s...
+
+2026-06-02 22:16:51,780 [INFO] [22:16:51] Verificando BTCUSDT...
+2026-06-02 22:16:52,149 [INFO]   EMA12=85938.4403  EMA26=78439.0923  RSI=74.9
+2026-06-02 22:16:52,845 [INFO]   Preco atual: 90533.4000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:16:52,845 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:16:52,845 [INFO]   Aguardando 60s...
+
+2026-06-02 22:17:52,846 [INFO] [22:17:52] Verificando BTCUSDT...
+2026-06-02 22:17:53,887 [INFO]   EMA12=85917.9172  EMA26=78429.2108  RSI=74.8
+2026-06-02 22:17:54,617 [INFO]   Preco atual: 90400.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:17:54,618 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:17:54,618 [INFO]   Aguardando 60s...
+
+2026-06-02 22:18:54,619 [INFO] [22:18:54] Verificando BTCUSDT...
+2026-06-02 22:18:55,662 [INFO]   EMA12=85933.3018  EMA26=78436.6182  RSI=74.9
+2026-06-02 22:18:56,453 [INFO]   Preco atual: 90500.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:18:56,453 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:18:56,453 [INFO]   Aguardando 60s...
+
+2026-06-02 22:19:56,454 [INFO] [22:19:56] Verificando BTCUSDT...
+2026-06-02 22:19:56,969 [INFO]   EMA12=85897.4095  EMA26=78419.3367  RSI=74.7
+2026-06-02 22:19:57,697 [INFO]   Preco atual: 90266.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:19:57,698 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:19:57,698 [INFO]   Aguardando 60s...
+
+2026-06-02 22:20:57,699 [INFO] [22:20:57] Verificando BTCUSDT...
+2026-06-02 22:20:58,364 [INFO]   EMA12=85805.3479  EMA26=78375.0108  RSI=73.8
+2026-06-02 22:20:59,063 [INFO]   Preco atual: 89668.3000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:20:59,064 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:20:59,064 [INFO]   Aguardando 60s...
+
+2026-06-02 22:21:59,065 [INFO] [22:21:59] Verificando BTCUSDT...
+2026-06-02 22:21:59,426 [INFO]   EMA12=85856.3787  EMA26=78399.5812  RSI=74.4
+2026-06-02 22:22:00,407 [INFO]   Preco atual: 90000.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:22:00,407 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:22:00,407 [INFO]   Aguardando 60s...
+
+2026-06-02 22:23:00,408 [INFO] [22:23:00] Verificando BTCUSDT...
+2026-06-02 22:23:00,775 [INFO]   EMA12=85779.4556  EMA26=78362.5441  RSI=73.6
+2026-06-02 22:23:01,503 [INFO]   Preco atual: 89500.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:23:01,503 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:23:01,503 [INFO]   Aguardando 60s...
+
+2026-06-02 22:24:01,504 [INFO] [22:24:01] Verificando BTCUSDT...
+2026-06-02 22:24:01,874 [INFO]   EMA12=85856.3787  EMA26=78399.5812  RSI=74.4
+2026-06-02 22:24:02,584 [INFO]   Preco atual: 90000.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:24:02,585 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:24:02,585 [INFO]   Aguardando 60s...
+
+2026-06-02 22:25:02,586 [INFO] [22:25:02] Verificando BTCUSDT...
+2026-06-02 22:25:03,612 [INFO]   EMA12=85917.9172  EMA26=78429.2108  RSI=74.8
+2026-06-02 22:26:36,325 [INFO] =======================================================
+2026-06-02 22:26:36,325 [INFO]   ROBO BYBIT INICIADO
+2026-06-02 22:26:36,325 [INFO]   Par: BTCUSDT | Timeframe: 15m
+2026-06-02 22:26:36,325 [INFO]   EMA 12/26 | RSI 14
+2026-06-02 22:26:36,326 [INFO]   SL: 1.5%  TP: 3.0%
+2026-06-02 22:26:36,326 [INFO]   Modo: TESTNET
+2026-06-02 22:26:36,326 [INFO] =======================================================
+2026-06-02 22:26:36,326 [INFO] [22:26:36] Verificando BTCUSDT...
+2026-06-02 22:26:37,727 [INFO]   EMA12=90119.8660  EMA26=88902.6824  RSI=60.2
+2026-06-02 22:26:38,449 [INFO]   Preco atual: 90266.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:26:38,450 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:26:38,450 [INFO]   Aguardando 60s...
+
+2026-06-02 22:27:38,451 [INFO] [22:27:38] Verificando BTCUSDT...
+2026-06-02 22:27:38,833 [INFO]   EMA12=90205.6814  EMA26=88944.0009  RSI=62.2
+2026-06-02 22:27:39,599 [INFO]   Preco atual: 90824.5000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:27:39,599 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:27:39,600 [INFO]   Aguardando 60s...
+
+2026-06-02 22:28:39,600 [INFO] [22:28:39] Verificando BTCUSDT...
+2026-06-02 22:28:39,967 [INFO]   EMA12=90201.9122  EMA26=88942.1861  RSI=62.1
+2026-06-02 22:28:40,747 [INFO]   Preco atual: 90800.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:28:40,747 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:28:40,748 [INFO]   Aguardando 60s...
+
+2026-06-02 22:29:40,748 [INFO] [22:29:40] Verificando BTCUSDT...
+2026-06-02 22:29:41,543 [INFO]   EMA12=90155.7583  EMA26=88919.9639  RSI=61.2
+2026-06-02 22:29:42,295 [INFO]   Preco atual: 90500.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:29:42,295 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:29:42,296 [INFO]   Aguardando 60s...
+
+2026-06-02 22:30:42,296 [INFO] [22:30:42] Verificando BTCUSDT...
+2026-06-02 22:30:42,645 [INFO]   EMA12=90148.9282  EMA26=89006.8653  RSI=55.6
+2026-06-02 22:30:43,350 [INFO]   Preco atual: 90500.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:30:43,350 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:30:43,351 [INFO]   Aguardando 60s...
+
+2026-06-02 22:31:43,351 [INFO] [22:31:43] Verificando BTCUSDT...
+2026-06-02 22:31:43,723 [INFO]   EMA12=89995.0820  EMA26=88932.7912  RSI=51.3
+2026-06-02 22:31:44,454 [INFO]   Preco atual: 89500.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:31:44,454 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:31:44,455 [INFO]   Aguardando 60s...
+
+2026-06-02 22:32:44,455 [INFO] [22:32:44] Verificando BTCUSDT...
+2026-06-02 22:32:44,822 [INFO]   EMA12=90133.5436  EMA26=88999.4579  RSI=55.2
+2026-06-02 22:32:45,535 [INFO]   Preco atual: 90400.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:32:45,536 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:32:45,536 [INFO]   Aguardando 60s...
+
+2026-06-02 22:33:45,537 [INFO] [22:33:45] Verificando BTCUSDT...
+2026-06-02 22:33:45,906 [INFO]   EMA12=90072.0051  EMA26=88969.8283  RSI=53.6
+2026-06-02 22:33:46,633 [INFO]   Preco atual: 90000.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:33:46,634 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:33:46,634 [INFO]   Aguardando 60s...
+
+2026-06-02 22:34:46,635 [INFO] [22:34:46] Verificando BTCUSDT...
+2026-06-02 22:34:46,981 [INFO]   EMA12=89850.4667  EMA26=88863.1616  RSI=47.5
+2026-06-02 22:34:47,689 [INFO]   Preco atual: 88560.0000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-02 22:34:47,689 [INFO]   HOLD - nenhuma acao
+2026-06-02 22:34:47,689 [INFO]   Aguardando 60s...
+
+2026-06-03 09:57:37,935 [INFO] [09:57:37] Verificando BTCUSDT...
+2026-06-03 09:57:47,999 [ERROR]   ERRO: HTTPSConnectionPool(host='api-testnet.bybit.com', port=443): Read timed out. (read timeout=10)
+Traceback (most recent call last):
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1450, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api-testnet.bybit.com', port=443): Read timed out. (read timeout=10)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\55119\OneDrive\Desktop\bybit_bot\bot.py", line 170, in run
+    df      = get_klines(SYMBOL, TIMEFRAME)
+  File "C:\Users\55119\OneDrive\Desktop\bybit_bot\bot.py", line 39, in get_klines
+    resp = session.get_kline(
+        category="linear",
+    ...<2 lines>...
+        limit=limit,
+    )
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\pybit\_v5_market.py", line 33, in get_kline
+    return self._submit_request(
+           ~~~~~~~~~~~~~~~~~~~~^
+        method="GET",
+        ^^^^^^^^^^^^^
+        path=f"{self.endpoint}{Market.GET_KLINE}",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        query=kwargs,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\pybit\_http_manager.py", line 251, in _submit_request
+    self._handle_network_error(e, retries_attempted)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\pybit\_http_manager.py", line 521, in _handle_network_error
+    raise error
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\pybit\_http_manager.py", line 241, in _submit_request
+    response = self.client.send(request, timeout=self.timeout)
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api-testnet.bybit.com', port=443): Read timed out. (read timeout=10)
+2026-06-03 09:57:49,233 [INFO]   Aguardando 60s...
+
+2026-06-03 09:58:49,236 [INFO] [09:58:49] Verificando BTCUSDT...
+2026-06-03 09:58:50,365 [INFO]   EMA12=141684.0811  EMA26=134039.4275  RSI=54.4
+2026-06-03 09:58:51,232 [INFO]   Preco atual: 127848.3000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 09:58:51,233 [INFO]   HOLD - nenhuma acao
+2026-06-03 09:58:51,233 [INFO]   Aguardando 60s...
+
+2026-06-03 09:59:51,234 [INFO] [09:59:51] Verificando BTCUSDT...
+2026-06-03 09:59:52,397 [INFO]   EMA12=141610.2964  EMA26=134003.9016  RSI=54.2
+2026-06-03 09:59:56,377 [INFO]   Preco atual: 127368.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 09:59:56,377 [INFO]   HOLD - nenhuma acao
+2026-06-03 09:59:56,377 [INFO]   Aguardando 60s...
+
+2026-06-03 10:01:06,856 [INFO] =======================================================
+2026-06-03 10:01:06,857 [INFO]   ROBO BYBIT INICIADO
+2026-06-03 10:01:06,858 [INFO]   Par: BTCUSDT | Timeframe: 15m
+2026-06-03 10:01:06,858 [INFO]   EMA 12/26 | RSI 14
+2026-06-03 10:01:06,859 [INFO]   SL: 1.5%  TP: 3.0%
+2026-06-03 10:01:06,859 [INFO]   Modo: TESTNET
+2026-06-03 10:01:06,859 [INFO] =======================================================
+2026-06-03 10:01:06,860 [INFO] [10:01:06] Verificando BTCUSDT...
+2026-06-03 10:01:07,893 [INFO]   EMA12=139639.4011  EMA26=133617.7101  RSI=54.1
+2026-06-03 10:01:08,774 [INFO]   Preco atual: 128918.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:01:08,774 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:01:08,775 [INFO]   Aguardando 60s...
+
+2026-06-03 10:02:08,775 [INFO] [10:02:08] Verificando BTCUSDT...
+2026-06-03 10:02:09,207 [INFO]   EMA12=139635.9396  EMA26=133616.0435  RSI=54.1
+2026-06-03 10:02:10,011 [INFO]   Preco atual: 128896.2000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:02:10,011 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:02:10,012 [INFO]   Aguardando 60s...
+
+2026-06-03 10:03:10,012 [INFO] [10:03:10] Verificando BTCUSDT...
+2026-06-03 10:03:10,378 [INFO]   EMA12=139691.8781  EMA26=133642.9768  RSI=54.2
+2026-06-03 10:03:11,145 [INFO]   Preco atual: 129259.8000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:03:11,145 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:03:11,145 [INFO]   Aguardando 60s...
+
+2026-06-03 10:04:11,145 [INFO] [10:04:11] Verificando BTCUSDT...
+2026-06-03 10:04:12,186 [INFO]   EMA12=139235.0473  EMA26=133423.0213  RSI=53.2
+2026-06-03 10:04:13,611 [INFO]   Preco atual: 126290.4000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:04:13,611 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:04:13,611 [INFO]   Aguardando 60s...
+
+2026-06-03 10:05:13,612 [INFO] [10:05:13] Verificando BTCUSDT...
+2026-06-03 10:05:14,244 [INFO]   EMA12=139152.2781  EMA26=133383.1694  RSI=53.1
+2026-06-03 10:05:15,016 [INFO]   Preco atual: 125752.4000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:05:15,017 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:05:15,017 [INFO]   Aguardando 60s...
+
+2026-06-03 10:06:15,018 [INFO] [10:06:15] Verificando BTCUSDT...
+2026-06-03 10:06:15,554 [INFO]   EMA12=139219.8319  EMA26=133415.6953  RSI=53.2
+2026-06-03 10:06:16,346 [INFO]   Preco atual: 126191.5000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:06:16,346 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:06:16,347 [INFO]   Aguardando 60s...
+
+2026-06-03 10:07:16,347 [INFO] [10:07:16] Verificando BTCUSDT...
+2026-06-03 10:07:17,343 [INFO]   EMA12=138991.0627  EMA26=133305.5472  RSI=52.7
+2026-06-03 10:07:18,750 [INFO]   Preco atual: 124704.5000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:07:18,751 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:07:18,751 [INFO]   Aguardando 60s...
+
+2026-06-03 10:08:18,752 [INFO] [10:08:18] Verificando BTCUSDT...
+2026-06-03 10:08:19,820 [INFO]   EMA12=138991.0627  EMA26=133305.5472  RSI=52.7
+2026-06-03 10:08:20,703 [INFO]   Preco atual: 124704.5000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:08:20,703 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:08:20,704 [INFO]   Aguardando 60s...
+
+2026-06-03 10:09:20,704 [INFO] [10:09:20] Verificando BTCUSDT...
+2026-06-03 10:09:21,135 [INFO]   EMA12=138976.3242  EMA26=133298.4509  RSI=52.7
+2026-06-03 10:09:22,674 [INFO]   Preco atual: 124608.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:09:22,675 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:09:22,675 [INFO]   Aguardando 60s...
+
+2026-06-03 10:10:22,676 [INFO] [10:10:22] Verificando BTCUSDT...
+2026-06-03 10:10:23,087 [INFO]   EMA12=138976.3242  EMA26=133298.4509  RSI=52.7
+2026-06-03 10:10:24,406 [INFO]   Preco atual: 124608.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:10:24,406 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:10:24,406 [INFO]   Aguardando 60s...
+
+2026-06-03 10:11:24,407 [INFO] [10:11:24] Verificando BTCUSDT...
+2026-06-03 10:11:24,933 [INFO]   EMA12=138870.1704  EMA26=133247.3398  RSI=52.4
+2026-06-03 10:11:25,743 [INFO]   Preco atual: 123918.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:11:25,743 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:11:25,744 [INFO]   Aguardando 60s...
+
+2026-06-03 10:12:25,745 [INFO] [10:12:25] Verificando BTCUSDT...
+2026-06-03 10:12:26,119 [INFO]   EMA12=139249.1858  EMA26=133429.8287  RSI=53.3
+2026-06-03 10:12:27,050 [INFO]   Preco atual: 126382.3000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:12:27,051 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:12:27,051 [INFO]   Aguardando 60s...
+
+2026-06-03 10:13:27,052 [INFO] [10:13:27] Verificando BTCUSDT...
+2026-06-03 10:13:27,627 [INFO]   EMA12=139087.8627  EMA26=133352.1546  RSI=52.9
+2026-06-03 10:13:28,426 [INFO]   Preco atual: 125333.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:13:28,427 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:13:28,427 [INFO]   Aguardando 60s...
+
+2026-06-03 10:14:28,448 [INFO] [10:14:28] Verificando BTCUSDT...
+2026-06-03 10:14:29,485 [INFO]   EMA12=139082.4781  EMA26=133349.5620  RSI=52.9
+2026-06-03 10:14:30,270 [INFO]   Preco atual: 125298.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:14:30,270 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:14:30,270 [INFO]   Aguardando 60s...
+
+2026-06-03 10:15:30,271 [INFO] [10:15:30] Verificando BTCUSDT...
+2026-06-03 10:15:30,694 [INFO]   EMA12=136985.0826  EMA26=132755.7269  RSI=52.3
+2026-06-03 10:15:32,122 [INFO]   Preco atual: 126678.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:15:32,122 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:15:32,123 [INFO]   Aguardando 60s...
+
+2026-06-03 10:16:32,115 [INFO] [10:16:32] Verificando BTCUSDT...
+2026-06-03 10:16:32,995 [INFO]   EMA12=136932.0826  EMA26=132730.2084  RSI=52.2
+2026-06-03 10:16:33,856 [INFO]   Preco atual: 126334.2000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:16:33,857 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:16:33,857 [INFO]   Aguardando 60s...
+
+2026-06-03 10:17:33,847 [INFO] [10:17:33] Verificando BTCUSDT...
+2026-06-03 10:17:34,273 [INFO]   EMA12=137003.7903  EMA26=132764.7343  RSI=52.4
+2026-06-03 10:17:35,081 [INFO]   Preco atual: 126800.3000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:17:35,082 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:17:35,082 [INFO]   Aguardando 60s...
+
+2026-06-03 10:18:35,071 [INFO] [10:18:35] Verificando BTCUSDT...
+2026-06-03 10:18:35,451 [INFO]   EMA12=136932.0826  EMA26=132730.2084  RSI=52.2
+2026-06-03 10:18:36,171 [INFO]   Preco atual: 126334.2000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:18:36,171 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:18:36,171 [INFO]   Aguardando 60s...
+
+2026-06-03 10:19:36,161 [INFO] [10:19:36] Verificando BTCUSDT...
+2026-06-03 10:19:36,635 [INFO]   EMA12=137069.5595  EMA26=132796.4010  RSI=52.5
+2026-06-03 10:19:37,431 [INFO]   Preco atual: 127227.8000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:19:37,431 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:19:37,432 [INFO]   Aguardando 60s...
+
+2026-06-03 10:20:37,422 [INFO] [10:20:37] Verificando BTCUSDT...
+2026-06-03 10:20:37,794 [INFO]   EMA12=136939.4826  EMA26=132733.7714  RSI=52.2
+2026-06-03 10:20:39,193 [INFO]   Preco atual: 126382.3000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:20:39,194 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:20:39,194 [INFO]   Aguardando 60s...
+
+2026-06-03 10:24:37,412 [INFO] =======================================================
+2026-06-03 10:24:37,413 [INFO]   ROBO BYBIT INICIADO
+2026-06-03 10:24:37,414 [INFO]   Par: BTCUSDT | Timeframe: 15m
+2026-06-03 10:24:37,414 [INFO]   EMA 9/21 | RSI 14
+2026-06-03 10:24:37,415 [INFO]   SL: 1.5%  TP: 3.0%
+2026-06-03 10:24:37,415 [INFO]   Modo: TESTNET
+2026-06-03 10:24:37,416 [INFO] =======================================================
+2026-06-03 10:24:37,416 [INFO] [10:24:37] Verificando BTCUSDT...
+2026-06-03 10:24:38,560 [INFO]   EMA9=136238.8402  EMA21=134751.9586  RSI=52.3
+2026-06-03 10:24:39,390 [INFO]   Preco atual: 126678.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:24:39,391 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:24:39,391 [INFO]   Aguardando 60s...
+
+2026-06-03 10:25:39,381 [INFO] [10:25:39] Verificando BTCUSDT...
+2026-06-03 10:25:39,764 [INFO]   EMA9=135841.3802  EMA21=134571.2950  RSI=51.7
+2026-06-03 10:25:40,522 [INFO]   Preco atual: 124691.4000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:25:40,522 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:25:40,523 [INFO]   Aguardando 60s...
+
+2026-06-03 10:26:40,512 [INFO] [10:26:40] Verificando BTCUSDT...
+2026-06-03 10:26:40,890 [INFO]   EMA9=135824.8402  EMA21=134563.7768  RSI=51.7
+2026-06-03 10:26:41,732 [INFO]   Preco atual: 124608.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:26:41,733 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:26:41,733 [INFO]   Aguardando 60s...
+
+2026-06-03 10:27:41,722 [INFO] [10:27:41] Verificando BTCUSDT...
+2026-06-03 10:27:42,076 [INFO]   EMA9=135841.3802  EMA21=134571.2950  RSI=51.7
+2026-06-03 10:27:42,814 [INFO]   Preco atual: 124691.4000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:27:42,814 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:27:42,814 [INFO]   Aguardando 60s...
+
+2026-06-03 10:28:42,804 [INFO] [10:28:42] Verificando BTCUSDT...
+2026-06-03 10:28:43,313 [INFO]   EMA9=135879.5202  EMA21=134588.6314  RSI=51.8
+2026-06-03 10:28:44,147 [INFO]   Preco atual: 124882.1000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:28:44,149 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:28:44,149 [INFO]   Aguardando 60s...
+
+2026-06-03 10:29:44,143 [INFO] [10:29:44] Verificando BTCUSDT...
+2026-06-03 10:29:44,496 [INFO]   EMA9=135844.0002  EMA21=134572.4859  RSI=51.7
+2026-06-03 10:29:45,871 [INFO]   Preco atual: 124704.5000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:29:45,871 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:29:45,872 [INFO]   Aguardando 60s...
+
+2026-06-03 10:30:45,862 [INFO] [10:30:45] Verificando BTCUSDT...
+2026-06-03 10:30:46,305 [INFO]   EMA9=133857.6122  EMA21=133784.2341  RSI=48.9
+2026-06-03 10:30:47,090 [INFO]   Preco atual: 125988.7000 | Saldo: 0.00 USDT | Sinal: HOLD
+2026-06-03 10:30:47,090 [INFO]   HOLD - nenhuma acao
+2026-06-03 10:30:47,091 [INFO]   Aguardando 60s...
+
+2026-06-03 10:31:47,080 [INFO] [10:31:47] Verificando BTCUSDT...
+2026-06-03 10:31:48,091 [INFO]   EMA9=133634.9522  EMA21=133683.0250  RSI=48.5
+2026-06-03 10:31:48,785 [INFO]   Preco atual: 124875.4000 | Saldo: 0.00 USDT | Sinal: SELL
+2026-06-03 10:31:48,786 [INFO]   VENDA detectada - abrindo posicao SHORT
+2026-06-03 10:31:48,791 [INFO]   -> Enviando ordem Sell | qty=0.001 | SL=126748.5310 | TP=121129.1380
+2026-06-03 10:31:49,182 [ERROR]   ERRO: Dear User, The product or service you are seeking to access is not available to you due to regulatory restrictions. If you believe you are a permitted customer of this product or service, please contact our Customer Support(/en/help-center/s/webform) for assistance. Thank You. (ErrCode: 10024) (ErrTime: 13:31:49).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "BTCUSDT", "side": "Sell", "orderType": "Market", "qty": "0.001", "stopLoss": "126748.5", "takeProfit": "121129.1", "timeInForce": "GoodTillCancel", "reduceOnly": false, "closeOnTrigger": false}.
+Traceback (most recent call last):
+  File "C:\Users\55119\OneDrive\Desktop\bybit_bot\bot.py", line 193, in run
+    place_order("Sell", QUANTITY, price)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\55119\OneDrive\Desktop\bybit_bot\bot.py", line 136, in place_order
+    resp = session.place_order(**params)
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\pybit\_v5_trade.py", line 21, in place_order
+    return self._submit_request(
+           ~~~~~~~~~~~~~~~~~~~~^
+        method="POST",
+        ^^^^^^^^^^^^^^
+    ...<2 lines>...
+        auth=True,
+        ^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\pybit\_http_manager.py", line 244, in _submit_request
+    return self._handle_response(response, method, path, req_params, recv_window, retries_attempted)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\55119\AppData\Local\Programs\Python\Python313\Lib\site-packages\pybit\_http_manager.py", line 474, in _handle_response
+    raise InvalidRequestError(
+    ...<5 lines>...
+    )
+pybit.exceptions.InvalidRequestError: Dear User, The product or service you are seeking to access is not available to you due to regulatory restrictions. If you believe you are a permitted customer of this product or service, please contact our Customer Support(/en/help-center/s/webform) for assistance. Thank You. (ErrCode: 10024) (ErrTime: 13:31:49).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "BTCUSDT", "side": "Sell", "orderType": "Market", "qty": "0.001", "stopLoss": "126748.5", "takeProfit": "121129.1", "timeInForce": "GoodTillCancel", "reduceOnly": false, "closeOnTrigger": false}.
+2026-06-03 10:31:49,448 [INFO]   Aguardando 60s...
+
