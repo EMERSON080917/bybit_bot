@@ -1,0 +1,9 @@
+{
+  "appId": "com.emerson.jogo2048",
+  "appName": "Jogo 2048",
+  "webDir": "www",
+  "backgroundColor": "#faf8ef",
+  "android": {
+    "allowMixedContent": false
+  }
+}
