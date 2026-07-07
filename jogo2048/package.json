@@ -1,0 +1,17 @@
+{
+  "name": "jogo2048",
+  "version": "1.0.0",
+  "description": "Jogo 2048 para Android — feito com Capacitor",
+  "private": true,
+  "scripts": {
+    "android:add": "cap add android",
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
