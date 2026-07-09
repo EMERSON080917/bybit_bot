@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'br.com.cltpj.simulador'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'br.com.cltpj.simulador'
+        minSdk 23
+        targetSdk 35
+        versionCode 2
+        versionName '1.1'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+// O web app (index.html) mora em clt_vs_pj/index.html — copiado para os assets a cada build
+tasks.register('copyWebApp', Copy) {
+    from layout.projectDirectory.file('../../index.html')
+    into layout.projectDirectory.dir('src/main/assets')
+}
+preBuild.dependsOn copyWebApp
