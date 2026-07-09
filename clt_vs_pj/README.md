@@ -1,9 +1,23 @@
 # Simulador CLT × PJ
 
-Aplicativo web mobile-first para comparar um salário CLT com um faturamento PJ
+Aplicativo para comparar um salário CLT com um faturamento PJ
 (Simples Nacional) e ver quanto sobra de verdade em cada regime.
 
-## Como usar no celular
+## Instalar no Android (APK)
+
+1. Baixe o arquivo [`CLTxPJ.apk`](CLTxPJ.apk) no celular
+   (no GitHub: toque no arquivo → botão de download).
+2. Abra o arquivo baixado e confirme a instalação. Se o Android pedir,
+   autorize a **instalação de apps de fontes desconhecidas** para o navegador.
+3. O app "CLT x PJ" aparece na lista de aplicativos e funciona 100% offline.
+
+O APK é um WebView mínimo (~11 KB) que embute o `index.html` — sem internet,
+sem permissões, sem anúncios. Ele é assinado com uma chave de depuração
+(instalação manual); para publicar na Play Store seria preciso assinar com
+uma chave própria. Para recompilar: `clt_vs_pj/android/build.sh`
+(não precisa do Android SDK — usa javac + dx + pyaxml).
+
+## Usar no navegador (qualquer celular, inclusive iPhone)
 
 1. Abra o arquivo `index.html` em qualquer navegador (ou hospede em qualquer
    serviço de páginas estáticas, como GitHub Pages).
