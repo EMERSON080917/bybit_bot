@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Como criar senhas seguras (e não esquecê-las nunca mais) | TechClaro</title>
+  <meta name="description" content="Aprenda a criar senhas fortes, entenda por que senhas curtas são quebradas em segundos e conheça gerenciadores de senhas e autenticação em duas etapas.">
+  <link rel="canonical" href="https://www.seusite.com.br/artigos/como-criar-senhas-seguras.html">
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- GOOGLE ADSENSE: cole aqui o script do AdSense após a aprovação -->
+</head>
+<body>
+
+<header class="topo">
+  <div class="topo-conteudo">
+    <a class="logo" href="../index.html">Tech<span>Claro</span></a>
+    <nav aria-label="Navegação principal">
+      <ul class="menu">
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="../index.html#artigos">Artigos</a></li>
+        <li><a href="../sobre.html">Sobre</a></li>
+        <li><a href="../contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="artigo">
+    <header>
+      <h1>Como criar senhas seguras (e não esquecê-las nunca mais)</h1>
+      <p class="meta">Publicado em 3 de julho de 2026 · Categoria: Segurança Digital · 7 min de leitura</p>
+    </header>
+
+    <p>Vazamentos de dados acontecem toda semana, e a maior parte das invasões de contas não envolve nenhuma técnica sofisticada: o invasor simplesmente testa senhas óbvias ou reutiliza combinações de e-mail e senha que vazaram de outros serviços. A boa notícia é que se proteger é mais simples do que parece — e não exige memorizar dezenas de códigos malucos.</p>
+
+    <div class="espaco-anuncio" aria-hidden="true">Espaço reservado para anúncio</div>
+
+    <h2>Por que senhas fracas caem em segundos</h2>
+    <p>Programas de quebra de senha testam bilhões de combinações por segundo e começam pelas mais prováveis: datas de nascimento, nomes de times, sequências como "123456" e palavras do dicionário com trocas previsíveis ("s3nh@"). O tempo que um ataque leva para quebrar uma senha cresce de forma explosiva com o comprimento dela:</p>
+
+    <div class="tabela-rolagem">
+      <table>
+        <thead>
+          <tr><th>Senha</th><th>Exemplo</th><th>Tempo estimado para quebrar</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>6 números</td><td>150390</td><td>Instantâneo</td></tr>
+          <tr><td>8 letras minúsculas</td><td>abacaxi1</td><td>Minutos a horas</td></tr>
+          <tr><td>10 caracteres mistos</td><td>Xk3!m9Qz2#</td><td>Alguns anos</td></tr>
+          <tr><td>4 palavras aleatórias (20+ caracteres)</td><td>trem-azul-manga-farol</td><td>Séculos</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>A lição é clara: <strong>comprimento importa mais do que símbolos estranhos</strong>. Uma frase longa e aleatória é ao mesmo tempo mais forte e mais fácil de lembrar do que uma senha curta cheia de caracteres especiais.</p>
+
+    <h2>O método das quatro palavras</h2>
+    <p>Uma forma prática de criar uma senha forte e memorável:</p>
+    <ol>
+      <li>Escolha <strong>quatro palavras aleatórias</strong>, sem relação entre si e sem ligação com a sua vida (nada de nome de filho ou time do coração). Exemplo: <em>vidro, tartaruga, norte, piano</em>.</li>
+      <li>Junte-as com um separador: <em>vidro-tartaruga-norte-piano</em>.</li>
+      <li>Se o site exigir, acrescente uma maiúscula e um número: <em>Vidro-tartaruga-norte-piano7</em>.</li>
+    </ol>
+    <p>O resultado tem quase 30 caracteres, é praticamente impossível de quebrar por força bruta e você consegue lembrar criando uma imagem mental absurda (uma tartaruga de vidro tocando piano rumo ao norte).</p>
+
+    <h2>A regra de ouro: uma senha por serviço</h2>
+    <p>Mesmo a senha mais forte do mundo vira um problema se for usada em vários lugares. Quando um site é invadido e o banco de dados vaza, os criminosos testam aquele e-mail e senha em bancos, redes sociais e lojas — um ataque chamado <em>credential stuffing</em>. Por isso, a regra número um da segurança de contas é: <strong>nunca repita senhas entre serviços importantes</strong>.</p>
+
+    <h2>Gerenciadores de senha: o cofre que resolve tudo</h2>
+    <p>Ninguém consegue memorizar cinquenta senhas únicas e longas — e não precisa. Um <strong>gerenciador de senhas</strong> cria e guarda senhas fortes para cada site, preenchendo os formulários automaticamente. Você só memoriza uma única senha-mestra (aí sim, use o método das quatro palavras).</p>
+    <p>Opções populares incluem Bitwarden (com plano gratuito completo), 1Password e Proton Pass, além dos gerenciadores integrados do Google, da Apple e do navegador. Qualquer um deles é imensamente mais seguro do que repetir senhas ou anotá-las em um caderno.</p>
+
+    <div class="espaco-anuncio" aria-hidden="true">Espaço reservado para anúncio</div>
+
+    <h2>Autenticação em duas etapas: a segunda tranca</h2>
+    <p>A autenticação em duas etapas (2FA) exige, além da senha, um segundo fator — normalmente um código temporário no celular. Assim, mesmo que a senha vaze, o invasor não entra. Em ordem de segurança:</p>
+    <ul>
+      <li><strong>Chaves de acesso (passkeys):</strong> o padrão mais moderno, que usa a biometria do próprio aparelho e dispensa senha. Ative onde estiver disponível.</li>
+      <li><strong>Aplicativo autenticador:</strong> Google Authenticator, Microsoft Authenticator ou o próprio gerenciador de senhas geram códigos que trocam a cada 30 segundos.</li>
+      <li><strong>SMS:</strong> melhor do que nada, mas vulnerável ao golpe de clonagem de chip. Use apenas se não houver outra opção.</li>
+    </ul>
+    <p>Priorize ativar a segunda etapa no seu <strong>e-mail principal</strong> (que serve para recuperar todas as outras contas), no banco e nas redes sociais.</p>
+
+    <h2>Checklist rápido</h2>
+    <ul>
+      <li>Senhas com <strong>16 caracteres ou mais</strong>, de preferência frases de palavras aleatórias;</li>
+      <li><strong>Uma senha diferente</strong> para cada serviço;</li>
+      <li><strong>Gerenciador de senhas</strong> para criar e guardar tudo;</li>
+      <li><strong>Duas etapas ativadas</strong> no e-mail, banco e redes sociais;</li>
+      <li>Desconfie de links recebidos por mensagem pedindo para "confirmar sua senha" — isso é phishing;</li>
+      <li>Verifique em serviços como o Have I Been Pwned se seu e-mail apareceu em vazamentos.</li>
+    </ul>
+
+    <h2>Conclusão</h2>
+    <p>Segurança de senhas não exige paranoia, exige método: senhas longas e únicas, um gerenciador para lembrá-las por você e um segundo fator nas contas importantes. Uma tarde de organização hoje evita semanas de dor de cabeça com uma conta invadida amanhã.</p>
+
+    <p><a href="../index.html#artigos">← Voltar para todos os artigos</a></p>
+  </article>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-conteudo">
+    <p>© 2026 TechClaro. Todos os direitos reservados.</p>
+    <ul>
+      <li><a href="../sobre.html">Sobre</a></li>
+      <li><a href="../contato.html">Contato</a></li>
+      <li><a href="../politica-de-privacidade.html">Política de Privacidade</a></li>
+      <li><a href="../termos-de-uso.html">Termos de Uso</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
