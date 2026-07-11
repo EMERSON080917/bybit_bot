@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Como funciona o Pix por trás das cortinas | TechClaro</title>
+  <meta name="description" content="A tecnologia por trás do Pix: o que acontece nos segundos de uma transferência, o papel do Banco Central, chaves Pix, e os recursos de segurança como o MED.">
+  <link rel="canonical" href="https://www.seusite.com.br/artigos/como-funciona-o-pix.html">
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- GOOGLE ADSENSE: cole aqui o script do AdSense após a aprovação -->
+</head>
+<body>
+
+<header class="topo">
+  <div class="topo-conteudo">
+    <a class="logo" href="../index.html">Tech<span>Claro</span></a>
+    <nav aria-label="Navegação principal">
+      <ul class="menu">
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="../index.html#artigos">Artigos</a></li>
+        <li><a href="../sobre.html">Sobre</a></li>
+        <li><a href="../contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="artigo">
+    <header>
+      <h1>Como funciona o Pix por trás das cortinas</h1>
+      <p class="meta">Publicado em 12 de junho de 2026 · Categoria: Tecnologia · 8 min de leitura</p>
+    </header>
+
+    <p>O Pix virou verbo: ninguém mais "faz uma transferência", faz um Pix. Lançado pelo Banco Central em novembro de 2020, ele se tornou um dos sistemas de pagamento instantâneo mais usados do mundo e referência internacional — vários países estudam ou copiam o modelo brasileiro. Mas o que acontece, tecnicamente, naqueles dois segundos entre o "confirmar" e o dinheiro cair na outra conta? É mais interessante do que parece.</p>
+
+    <div class="espaco-anuncio" aria-hidden="true">Espaço reservado para anúncio</div>
+
+    <h2>O que o Pix substituiu (e por que era lento antes)</h2>
+    <p>Antes do Pix, transferir dinheiro entre bancos diferentes dependia de sistemas em "lote": o TED processava em horário comercial, o DOC levava um dia útil, e ambos custavam caro. O dinheiro não "viajava" na hora — as ordens se acumulavam e eram liquidadas em janelas de processamento. O Pix trocou esse modelo por <strong>liquidação instantânea, transação a transação, 24 horas por dia, 7 dias por semana</strong> — inclusive feriados e madrugadas.</p>
+
+    <h2>A espinha dorsal: o SPI do Banco Central</h2>
+    <p>O coração do sistema é o <strong>SPI (Sistema de Pagamentos Instantâneos)</strong>, uma infraestrutura operada diretamente pelo Banco Central. Todos os bancos e instituições de pagamento participantes mantêm contas especiais no BC, e é <strong>entre essas contas</strong> que o dinheiro se move — em mensagens criptografadas trafegando por uma rede privada, fora da internet pública. Quando você faz um Pix:</p>
+    <ol>
+      <li>Seu banco valida a senha/biometria e verifica o saldo;</li>
+      <li>O banco envia a ordem ao SPI;</li>
+      <li>O SPI debita a conta do seu banco no BC e credita a do banco de destino;</li>
+      <li>O banco do recebedor credita a conta dele e confirma;</li>
+      <li>Você e o recebedor recebem a confirmação — tudo em segundos, tipicamente menos de dez.</li>
+    </ol>
+    <p>Detalhe importante: a transferência é <strong>definitiva</strong>. Não existe "cancelar" um Pix enviado — o que explica por que o sistema tem mecanismos específicos contra golpes, como veremos.</p>
+
+    <h2>Chaves Pix: o "apelido" da sua conta</h2>
+    <p>Ninguém quer digitar banco, agência e conta. A solução foi o <strong>DICT</strong>, um diretório central que associa "apelidos" — as chaves Pix — aos dados bancários reais. Você pode registrar como chave o CPF/CNPJ, o e-mail, o número de telefone ou uma <strong>chave aleatória</strong> (um código único, ideal para quem não quer expor dados pessoais ao receber pagamentos). Quando alguém digita sua chave, o sistema consulta o DICT, mostra seu nome para conferência e direciona o dinheiro à conta correta. Uma chave só pode estar ligada a uma conta por vez — por isso registrar sua chave em um banco a "reserva" para você.</p>
+
+    <div class="espaco-anuncio" aria-hidden="true">Espaço reservado para anúncio</div>
+
+    <h2>QR Code, aproximação e agendamento</h2>
+    <ul>
+      <li><strong>QR Code estático:</strong> uma imagem fixa com a chave do recebedor — o cartaz na barraca da feira;</li>
+      <li><strong>QR Code dinâmico:</strong> gerado a cada venda, já com valor e identificação — o padrão do comércio, que facilita conciliar pagamentos;</li>
+      <li><strong>Pix por aproximação:</strong> integração com as carteiras digitais do celular, aproximando o aparelho da maquininha como um cartão;</li>
+      <li><strong>Pix agendado e recorrente:</strong> programação de pagamentos futuros, aproximando o Pix do papel do débito automático;</li>
+      <li><strong>Pix Saque e Pix Troco:</strong> retirada de dinheiro em espécie no comércio, transformando qualquer loja em "caixa eletrônico".</li>
+    </ul>
+
+    <h2>Segurança: o que protege (e o que não protege)</h2>
+    <p>A infraestrutura do Pix nunca foi violada — as fraudes exploram o elo humano: golpes de engenharia social que convencem a vítima a <em>enviar</em> o dinheiro. Por isso o sistema ganhou camadas específicas de proteção:</p>
+    <ul>
+      <li><strong>Limites noturnos:</strong> entre 20h e 6h, os limites de transferência caem por padrão, dificultando extorsões;</li>
+      <li><strong>Limites personalizáveis:</strong> você define tetos por transação e por dia no aplicativo do banco — e aumentos levam horas para valer, freando golpes por pressão;</li>
+      <li><strong>MED (Mecanismo Especial de Devolução):</strong> em caso de golpe ou falha, a vítima aciona o banco, que pode <strong>bloquear os valores na conta do golpista</strong> enquanto o caso é analisado — quanto mais rápido o pedido, maior a chance de recuperar;</li>
+      <li><strong>Marcação de contas suspeitas:</strong> o BC mantém uma base compartilhada de contas envolvidas em fraudes, permitindo que os bancos bloqueiem transações de risco antes de completarem.</li>
+    </ul>
+
+    <h2>Por que o mundo copia o modelo</h2>
+    <p>A combinação que fez o Pix dar certo é rara: <strong>gratuito para pessoas físicas, obrigatório para os grandes bancos, instantâneo e operado pela autoridade monetária</strong>. Em poucos anos, ele bancarizou milhões de brasileiros, reduziu drasticamente o uso de dinheiro em espécie e derrubou o custo de pagamentos para o pequeno comércio, que antes pagava taxas altas de maquininha. Índia (com o UPI) e Brasil viraram os estudos de caso globais de pagamento instantâneo, e o modelo inspira projetos semelhantes em dezenas de países.</p>
+
+    <h2>Conclusão</h2>
+    <p>Cada Pix é uma pequena proeza de engenharia pública: validação no seu banco, mensagem criptografada ao Banco Central, liquidação entre contas no BC e confirmação — tudo em segundos, a qualquer hora. As chaves e QR Codes escondem a complexidade, e as camadas de segurança evoluem contra os golpes, que atacam pessoas, não o sistema. Conhecer esse funcionamento ajuda inclusive a se proteger: limites configurados, desconfiança de urgências e o MED acionado rápido são as ferramentas do usuário bem informado.</p>
+
+    <p><a href="../index.html#artigos">← Voltar para todos os artigos</a></p>
+  </article>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-conteudo">
+    <p>© 2026 TechClaro. Todos os direitos reservados.</p>
+    <ul>
+      <li><a href="../sobre.html">Sobre</a></li>
+      <li><a href="../contato.html">Contato</a></li>
+      <li><a href="../politica-de-privacidade.html">Política de Privacidade</a></li>
+      <li><a href="../termos-de-uso.html">Termos de Uso</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
