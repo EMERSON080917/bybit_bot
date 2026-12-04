@@ -1,4 +1,4 @@
-# 🤖 Robô de Trading Bybit — RSI + EMA Cross
+﻿# 🤖 Robô de Trading Bybit — RSI + EMA Cross
 
 Robô automatizado para a Bybit que opera futuros perpétuos usando a estratégia
 **EMA Crossover (9/21) filtrada pelo RSI (14)**.
@@ -14,6 +14,8 @@ Robô automatizado para a Bybit que opera futuros perpétuos usando a estratégi
 | `backtest.py` | Testa a estratégia em dados históricos |
 | `requirements.txt` | Dependências Python |
 | `bot.log` | Log gerado automaticamente ao rodar |
+| `teste_ordem.py` | Testa o envio de ordens na API |
+| `teste_spot.py` | Testa conexão e dados do mercado spot |
 
 ---
 
@@ -102,3 +104,4 @@ Take Profit: 3.0%  (relação risco/retorno 1:2)
 | Tamanho da ordem | `QUANTITY` |
 | Stop Loss / Take Profit | `STOP_LOSS_PCT` / `TAKE_PROFIT_PCT` |
 | Períodos do EMA | `EMA_FAST` / `EMA_SLOW` |
+
